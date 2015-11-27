@@ -106,10 +106,10 @@ public class SimpleXamlSecondViewModel : BaseViewModel
 ```
 
 Sources here: 
-[SimpleXamlFirstPage.xaml](https://github.com/daniel-luberda/DLToolkit.PageFactory/blob/master/Examples/Pages/SimpleXamlFirstPage.xaml)
-[SimpleXamlFirstPage.xaml.cs](https://github.com/daniel-luberda/DLToolkit.PageFactory/blob/master/Examples/Pages/SimpleXamlFirstPage.xaml.cs)
-[SimpleXamlFirstViewModel.cs](https://github.com/daniel-luberda/DLToolkit.PageFactory/blob/master/Examples/ViewModels/SimpleXamlFirstViewModel.cs)
+- [SimpleXamlFirstPage.xaml](https://github.com/daniel-luberda/DLToolkit.PageFactory/blob/master/Examples/Pages/SimpleXamlFirstPage.xaml)
+- [SimpleXamlFirstPage.xaml.cs](https://github.com/daniel-luberda/DLToolkit.PageFactory/blob/master/Examples/Pages/SimpleXamlFirstPage.xaml.cs)
+- [SimpleXamlFirstViewModel.cs](https://github.com/daniel-luberda/DLToolkit.PageFactory/blob/master/Examples/ViewModels/SimpleXamlFirstViewModel.cs)
 
-[SimpleXamlSecondPage.xaml](https://github.com/daniel-luberda/DLToolkit.PageFactory/blob/master/Examples/Pages/SimpleXamlSecondPage.xaml)
-[SimpleXamlSecondPage.xaml.cs](https://github.com/daniel-luberda/DLToolkit.PageFactory/blob/master/Examples/Pages/SimpleXamlSecondPage.xaml.cs)
-[SimpleXamlSecondViewModel.cs](https://github.com/daniel-luberda/DLToolkit.PageFactory/blob/master/Examples/ViewModels/SimpleXamlSecondViewModel.cs)
+- [SimpleXamlSecondPage.xaml](https://github.com/daniel-luberda/DLToolkit.PageFactory/blob/master/Examples/Pages/SimpleXamlSecondPage.xaml)
+- [SimpleXamlSecondPage.xaml.cs](https://github.com/daniel-luberda/DLToolkit.PageFactory/blob/master/Examples/Pages/SimpleXamlSecondPage.xaml.cs)
+- [SimpleXamlSecondViewModel.cs](https://github.com/daniel-luberda/DLToolkit.PageFactory/blob/master/Examples/ViewModels/SimpleXamlSecondViewModel.cs)
