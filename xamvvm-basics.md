@@ -1,5 +1,3 @@
-## **xamvvm** basics
-
 ### Pages and PageModels
 
 **xamvvm** uses `Pages` and `PageModels`. 
