@@ -112,5 +112,5 @@ PageFactory.SetCurrentFactory(factory);
 MainPage = this.GetPageFromCache<MainNavigationPageModel>() as NavigationPage;
 ```
 
-<sub>Here `MainPageModel` and `MainPage` have been registered automatically by assemly scan as the default value for `automaticAssembliesDiscovery` is `true`</sub>
+Here `MainPageModel` and `MainPage` have been registered automatically by assemly scan as the default value for `automaticAssembliesDiscovery` is `true`.
 
