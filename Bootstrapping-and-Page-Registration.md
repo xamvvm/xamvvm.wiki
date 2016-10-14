@@ -1,6 +1,6 @@
 ## Boostrapping
 
-Before you can use Pagefactory it must be inialized by creating an instance of a concrete Pagefactory class.
+Before you can use **xamvvm** it must be inialized by creating an instance of a concrete IBaseFactory class.
 
 These concrete Factories classes are available
 - **XamarinFormsPageFactory** for standard XamarinForms binding, the `BindingContext` proptery of the Page is set automatically to the PageModel
@@ -17,19 +17,19 @@ public XamarinFormsPageFactory(Application appInstance,
 
 - `appInstance`: a reference to your `Application` object. Just pass `this` when creating the factory from your Apps construtor
 - `maxPageCacheItems`: maximum number of pages that should be kept cached at a time. If the number of Pages exceeds this limit the page that was least used will be removed from the cache.
-- `automaticAssembliesDiscovery` : if true PageFactory will try to find all Page and according Pagemodels automatically at startup and register them.
+- `automaticAssembliesDiscovery` : if true **xamvvm** will try to find all Page and according Pagemodels automatically at startup and register them.
 - `additionalPagesAssemblies` : if you have PageModels defined in other assemblies than the current one, you can pass them here and they will be scanned for PageModels and Pages too.
 
 
-After contruting your `PageFactory` you have to set it as CurrentFactory so that PageFactory knows to use it from now on.
+After constructing your PageFactory you have to set it as CurrentFactory so that **xamvvm** knows to use it from now on.
 
 ```C#
-PageFactory.SetCurrentFactory(factory);
+XamvvmCore.SetCurrentFactory(factory);
 ```
 
 Which means also you could have more than one factory with different Pages/PageModels registered and you could swap them if you want.
 
-If you need to access the current PageFactory at a later time (which should be rarely necessary) you can do this by the static property `PageFactory.Current`.
+If you need to access the current PageFactory at a later time (which should be rarely necessary) you can do this by the static property `XamvvmCore.Current`.
 
 
 ### Registering PageModels manually
@@ -64,7 +64,7 @@ factory.RegisterView<DetailPageModel, DetailPage>(
 
 So if you don't want to use `automaticAssembliesDiscovery` you will have to do this for all Page/PageModel pairs. (you even can register PagemModels/Pages at later time in the programm).
 
-If you don't provide one or both of the funcs the object will be created using Reflection (again requires a paramerterless construtor) 
+If you don't provide one or both of the funcs the object will be created using Reflection (again requires a paramerterless construtor otherwise you will get an exception) 
 
 So this would be the same as above. Only registration (linking PageModel type to Page), creation via Reflection. No `automaticAssembliesDiscovery` necessary 
 
@@ -107,7 +107,7 @@ factory.RegisterView<MainNavigationPageModel, MainNavigationPage>(
         return navPage ;
     });
 
-PageFactory.SetCurrentFactory(factory);
+XamvvmCore.SetCurrentFactory(factory);
 
 MainPage = this.GetPageFromCache<MainNavigationPageModel>() as NavigationPage;
 ```

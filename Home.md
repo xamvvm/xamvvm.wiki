@@ -1,10 +1,10 @@
-# Welcome to the DLToolkit.PageFactory Wiki!
+# Welcome to the **xamvvm** Wiki!
 
-### **Naming conventions**
-Although this is a **MVVM framework** we decided to use the Xamarin Forms naming **Pages** instead of Views and **PageModels** instead of ViewModels
+>### **Naming conventions**
+>Although this is a **MVVM framework** we decided to use the Xamarin Forms naming **Pages** instead of Views and **PageModels** instead of ViewModels
 
 
-- [PageFactory Basics](PageFactory-Basics)
+- [**xamvvm** Basics](xamvvm-basics)
 - [Bootstrapping and Page Registration](Bootstrapping-and-Page-Registration)
 - [Pages and PageModels](Pages-and-PageModels)
 - [Navigation](Navigation)
@@ -12,7 +12,7 @@ Although this is a **MVVM framework** we decided to use the Xamarin Forms naming
 - [Commands](Commands)
 
 
-- [Logging](PageFactory-Basics)
+- [Logging](Logging)
 
 
 # Examples

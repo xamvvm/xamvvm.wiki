@@ -1,3 +1,5 @@
+#Needs to be updated to new API
+
 ## Basic XAML example
 
 ![](http://res.cloudinary.com/dqeaiomo8/image/upload/c_scale,w_250/v1444343288/PageFactory/Examples/xaml_simple1.png) ![](http://res.cloudinary.com/dqeaiomo8/image/upload/c_scale,w_250/v1444343288/PageFactory/Examples/xaml_simple2.png)
