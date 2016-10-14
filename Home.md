@@ -6,7 +6,7 @@ Although this is a **MVVM framework** we decided to use the Xamarin Forms naming
 
 - [PageFactory Basics](PageFactory-Basics)
 - [Bootstrapping and page registration](Registration)
-- [Pages and PageModels](Page-and-PageModels)
+- [Pages and PageModels](Pages-and-PageModels)
 - [Navigation](Navigation)
 - [Page Caching](Caching)
 - [Commands](Commands)
