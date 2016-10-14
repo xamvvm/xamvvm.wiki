@@ -1,8 +1,8 @@
-## PageFactory Basics
+## **xamvvm** basics
 
 ### Pages and PageModels
 
-`PageFactory` uses `Pages` and `PageModels`. 
+**xamvvm** uses `Pages` and `PageModels`. 
 
 - Every `Page` has to implement `IBasePage<PageModelType>`, the generic argument is a `PageModel` type that should be instantiated and linked to the page when the page is created.
 - Every `PageModel` must implement `INotifyPropertyChanged` or derive from a type that does.
@@ -10,19 +10,19 @@
 
 There are no other requirements.
 
-### Bootstrapping PageFactory
+### Bootstrapping **xamvvm**
 
-Before you can use PageFactory you have to create a concrete Factory instance and register it as Factory to use from now on.
+Before you can use **xamvvm** you have to create a concrete IBaseFactory instance and register it as factory to use from now on.
 
 The most basic way is:
 
 ```C#
 var factory = new XamarinFormsPageFactory(this);
-PageFactory.SetCurrentFactory(factory);
+XamvvmCore.SetCurrentFactory(factory);
 ```
 
-PageFactory will scan the current asambly for Pages and matching PageModels and register them. 
-*Only ViewModels with a para construtor can be registered by this way.*
+The PageFactory will scan the current asambly for Pages and matching PageModels and register them. 
+**Only ViewModels with a parameterless construtor can be registered by this way.**
 
 More on initialization and registration you kan find [here](Registration)
 
@@ -35,15 +35,15 @@ public App()
 
 	var factory = new XamarinFormsPageFactory(this);
 
-	PageFactory.SetCurrentFactory(factory);
+	XamvvmCore.SetCurrentFactory(factory);
 
 	MainPage = this.GetPageFromCache<MainNavigationPageModel>() as NavigationPage;
 }
 ```
 
-In most cases you won't need the static `PageFactory` object as all Methods are called as extension methods. (That we can even use them from our App class is due to the fact that Application implements `INotifyPropertyChanged`)
+In most cases you won't need the static `XamvvmCore` object as all Methods are called as extension methods. (That we can even use them from our App class is due to the fact that Application implements `INotifyPropertyChanged`)
 
-Some basic `PageFactory` methods you should know: 
+Some basic **xamvvm** methods you should know: 
 
 - **`GetPageFromCache<TPageModel>()`** - Gets (or creates) cached Page instance.
 - **`GetPageAsNewInstance<TPageModel>()`** - Creates a new Page Instance. New instance can replace existing cached Page instance (`bool saveOrReplaceInCache` argument).
@@ -58,24 +58,10 @@ var theSamePageFromCache = this.GetMessagablePageFromCache<HomePageModel>();
 
 #### Navigating
 
-To [navigate](Navigation) use this methods:
-
-- PageModel extension methods: `PushPage`, `PopPage`, `InsertPageBefore`, `RemovePage`, `PopPagesToRoot`, `SetNewRootAndReset`
-
-```C#
-var page = PageFactory.GetPageAsNewInstance<DetailsPage>().PushPage();
-await Task.Delay(5000);
-page.PopPage();
-```
-
-```C#
-var page = PageFactory.GetPageAsNewInstance<DetailsPage>();
-await PageFactory.PushPageAsync(page);
-await Task.Delay(5000);
-await PageFactory.PopPageAsync();
-```
+To [navigate](Navigation) use this PageModel extension methods: `PushPage`, `PopPage`, `InsertPageBefore`, `RemovePage`, `PopPagesToRoot`, `SetNewRootAndReset`
 
 
-### PageFactoryCommand, IPageFactoryCommand
+
+### BaseCommand, IBaseCommand
 - Generic PCL ICommand implementation
 - Supports generic command parameters
