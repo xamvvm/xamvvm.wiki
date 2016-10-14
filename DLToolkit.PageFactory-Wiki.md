@@ -1,4 +1,4 @@
-Welcome to the DLToolkit.PageFactory wiki!
+# Welcome to the DLToolkit.PageFactory wiki!
 
 ### **Naming conventions**
 Although this is a **MVVM framework** we decided to use the Xamarin Forms naming **Pages** instead of Views and **PageModels** instead of ViewModels
