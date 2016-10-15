@@ -1,3 +1,6 @@
+![](http://res.cloudinary.com/escamoteur/image/upload/c_scale,w_150/v1476538753/xamvvm_czapim.png)
+
+
 # Welcome to the **xamvvm** Wiki!
 
 >### **Naming conventions**
