@@ -1,4 +1,4 @@
-**xamvvm** contains a simple but hany loging service. It's implemented as extension method of the type `Object` which makes uts use very convinient.
+**xamvvm** contains a simple but handy loging service. It's implemented as extension method of the type `Object` which makes uts use very convinient.
 
 If you want to use it you have to create object that implements `IBaseLogger` 
 
