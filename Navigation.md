@@ -1,7 +1,6 @@
 **xamvvm** encourages<sup>*</sup> PageModel driven Navigation. Which means Pages shouln't now anything about the App's workflow. All Pushing and Popping of pages is done by the ViewModel.
 
-<sub>* You could almost say enforces. BUt if you would not want to use PageModel first navigation you are wrong here ;-) </sub>
-
+<sub>* You could almost say enforces. But if you would not want to use PageModel first navigation you are wrong here ;-) </sub>
 
 In almost all cases you will just use the PageModel extension functions that you can call on all PageModels that implement `INotifyPropertyChanged`.
 
@@ -137,10 +136,6 @@ If you want to cleanup the whole NavigationStack you can use `PopPagesToRootAsyn
 public static Task<bool> PopPagesToRootAsync<TCurrentPageModel>(this TCurrentPageModel currentPageModel, bool clearCache = false, bool animated = true)  where TCurrentPageModel : class, IBasePageModel
 ```
 
-
-
-
-
 #### Navigation interception
 
 If your PageModel or your Page implements one or more of the following Interfaces it will be notified when navigation events happen:
@@ -155,7 +150,7 @@ If your PageModel or your Page implements one or more of the following Interface
 
     public interface INavigationRemovingFromCache
     {
-        /// Triggered when removing from cache.
+        /// Triggered when page is removed from cache.
         void NavigationRemovingFromCache();
     }
 
