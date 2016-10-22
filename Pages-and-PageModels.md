@@ -4,7 +4,7 @@ All the follwing methods are extension methods based on IBasePageModel which is 
 
 ### Getting the current Page of a PageModel
 
-```
+```C#
 var currentPage =  this.GetCurrentPage()
 ```
 
@@ -13,7 +13,7 @@ If you want to follow the MVVM model this methods should be taboo for you.
 ### Get a Page for a different PageModel
 
 
-```
+```C#
 IBasePage<TPageModel> GetPageFromCache<TPageModel>(TPageModel pageModel = null,
                                                    string cacheKey = null)
 ```
@@ -27,10 +27,30 @@ If you want a new not cached instance of a Page you can use `GetPageAsNewInstanc
 
 ## Page convenience methods
 
-All the following methods are extension methods based on IBasePage and can be called from any code behind file of Pages that Implement `IBasePage<>`
+All the following methods are extension methods based on IBasePage and can be called from any code behind file of Pages that implement `IBasePage<>`
 
 
 ### Access the PageModel of a Page
+
+```C#
+TPageModel this.GetPageModel()
+```
+
+### Replace the PageModel of a Page
+
+```C#
+IBasePage<TPageModel> this.SetPageModel(TPageModel newPageModel);
+```
+
+### Execute an Action on the Page's PageModel
+
+```C#
+this.ExecuteOnPageModel(Action<TPageModel> action);
+```
+
+### Page creation methods
+
+There are Page creation extensions on Page level, but following MVVM philosophy you should forget that I have told you. 
 
 
 
