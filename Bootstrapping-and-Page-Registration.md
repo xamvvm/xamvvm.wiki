@@ -6,7 +6,7 @@ These concrete Factories classes are available
 - **XamarinFormsPageFactory** for standard XamarinForms binding, the `BindingContext` proptery of the Page is set automatically to the PageModel
 - **RxUIXamarinFormsPageFactory** for using *ReactiveUI* type bindings. the `ViewModel` property of the Page is set automatically to the PageModel
 
-Both offer construtors with the same parameters
+Both offer constructors with the same parameters
 
 ```C#
 public XamarinFormsPageFactory(Application appInstance, 
@@ -58,7 +58,7 @@ factory.RegisterView<DetailPageModel, DetailPage>(
             },
             createPage: () =>
             {
-                return new DetailPageModel();
+                return new DetailPage();
             });
 ```
 

@@ -79,6 +79,8 @@ So in the most simple form it looks like:
 bool success = await PushPageFromCacheAsync<PageModelTypeToPush>();
 ```
 
+This method as an optional `Action<PageModelTypeTpPush>` parameter too.
+
 When using this your PageModel will have no reference to your PageTypes at all.
 
 

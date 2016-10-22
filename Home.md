@@ -14,6 +14,7 @@
 - [Page Caching](Caching)
 - [Commands](Commands)
 
+- [HowTo...](HowTo)
 
 - [Logging](Logging)
 

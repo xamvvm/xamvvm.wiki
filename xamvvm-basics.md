@@ -19,7 +19,7 @@ var factory = new XamarinFormsPageFactory(this);
 XamvvmCore.SetCurrentFactory(factory);
 ```
 
-The PageFactory will scan the current asambly for Pages and matching PageModels and register them. 
+The PageFactory will scan the current assembly for Pages and matching PageModels and register them. 
 **Only ViewModels with a parameterless construtor can be registered by this way.**
 
 More on initialization and registration you kan find [here](Registration)
