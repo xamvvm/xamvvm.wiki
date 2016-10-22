@@ -114,6 +114,6 @@ MainPage = this.GetPageFromCache<MainNavigationPageModel>() as NavigationPage;
 
 Here `MainPageModel` and `MainPage` have been registered automatically by assemly scan as the default value for `automaticAssembliesDiscovery` is `true`.
 
-That we just can call this.GetPageFromCache is due to the fact that **xamvvm** includes extension methods for the Application class for convinience.
+That we just can call this.GetPageFromCache is due to the fact that **xamvvm** includes [extension methods for the Application class](https://github.com/xamvvm/xamvvm/blob/master/source/Xamvvm.Forms/Extensions/ApplicationExtensions.cs) for convinience.
  
 
