@@ -26,11 +26,11 @@ In this case you can provice a _cacheKey_ when creating/pushing pages.
 ## Removing Pages from the cache
 To remove a single Page from the cache you can use
 
-```
+```C#
 bool this.RemovePageTypeFromCache(string cacheKey = null) 
 ```
 If you want to clear the whole cache you can use
 
-```
+```C#
 this.ClearPageCache()
 ```
