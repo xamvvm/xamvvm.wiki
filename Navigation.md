@@ -86,7 +86,7 @@ When using this your PageModel will have no reference to your PageTypes at all.
 For pushing modal Pages two Methods with the same parameters `PushModalPageAsync` and `PushModalPageFromCacheAsync`
 
 
-## Popping Pages
+### Popping Pages
 
 Popping pages is straight forward:
 
@@ -105,7 +105,7 @@ If you have pushed the Page with`PushModalPageAsync` and `PushModalPageFromCache
 
 **Popping a page will not remove it from cache which means the linked ViewModel will stay in Memory too.**
 
-## Manipulating the Navigation Stack
+### Manipulating the Navigation Stack
 
 Sometimes it may be necessary to remove a Page that's somewhere down the stack from the NavigationStack so that wenn  popping this page will no longer displayed. This can be achieved by using  `RemovePageAsync()
 
@@ -138,7 +138,7 @@ If you want to cleanup the whole NavigationStack you can use `PopPagesToRootAsyn
 public static Task<bool> PopPagesToRootAsync<TCurrentPageModel>(this TCurrentPageModel currentPageModel, bool clearCache = false, bool animated = true)  where TCurrentPageModel : class, IBasePageModel
 ```
 
-#### Navigation interception
+### Navigation interception
 
 If your PageModel or your Page implements one or more of the following Interfaces it will be notified when navigation events happen:
 
