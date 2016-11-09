@@ -15,8 +15,12 @@ When the number of Pages in the cache exceeds this number the Page which was use
 
 ## Preventing caching of Pages
 
+If you apply the  `[DisableCache]` Attribute to Pages or to PageModels this Pages won't be cached.
+
+## Create Pages as new Instances
+
 If you create/Push your Pages with one of the _xxCreateAsNewInstancexx_ Methods they won't get cached.
-**TODO**We are thinking of adding an _NoCache_ Attribute to mark pages that should not be cached.
+
 
 ## Keeping more than one instance of the same Page in the cache
 It might be necessary to use more than one instance of a Page in your App.
