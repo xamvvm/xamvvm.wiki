@@ -138,6 +138,29 @@ If you want to cleanup the whole NavigationStack you can use `PopPagesToRootAsyn
 public static Task<bool> PopPagesToRootAsync<TCurrentPageModel>(this TCurrentPageModel currentPageModel, bool clearCache = false, bool animated = true)  where TCurrentPageModel : class, IBasePageModel
 ```
 
+Sometimes it makes much more sense just to replace the current _MainPage_ instead of building up a navigation stack e.g. Login pages. For this **xamvvm** offers `SetNewRootAndResetAsync`
+
+```
+	    /// <summary>
+	    /// Sets the new root and resets based on PageModel
+	    /// </summary>
+	    /// <returns>The new root and reset async.</returns>
+	    /// <param name="clearCache">If set to <c>true</c> clear cache.</param>
+	    /// <typeparam name="TPageModelOfNewRoot">The 1nd type parameter.</typeparam>
+	    Task<bool> SetNewRootAndResetAsync<TPageModelOfNewRoot>(bool clearCache = true)
+	        where TPageModelOfNewRoot : class, IBasePageModel;
+```
+
+
+This also exists as extension method to IBaseViewModel, so you can call it like
+
+```
+this.SetNewRootAndReset<NewRootPageModelType>()
+```
+
+There is also an overload that works on Page types instead on PageModelTypes but we recommend working always on PageModels.  
+
+
 ### Navigation interception
 
 If your PageModel or your Page implements one or more of the following Interfaces it will be notified when navigation events happen:
