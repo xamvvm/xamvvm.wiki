@@ -6,6 +6,8 @@
 >### **Naming conventions**
 >Although this is a **MVVM framework** we decided to use the Xamarin Forms naming **Pages** instead of Views and **PageModels** instead of ViewModels
 
+><sub>This doesn't mean you have to stick to this naming with your classes, you are free to name them View and ViewModel</sub>
+
 
 - [**xamvvm** Basics](xamvvm-basics)
 - [Bootstrapping and Page Registration](Bootstrapping-and-Page-Registration)

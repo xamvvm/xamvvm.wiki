@@ -3,7 +3,7 @@
 **xamvvm** uses `Pages` and `PageModels`. 
 
 - Every `Page` has to implement `IBasePage<PageModelType>`, the generic argument is a `PageModel` type that should be instantiated and linked to the page when the page is created.
-- Every `PageModel` must implement `INotifyPropertyChanged` or derive from a type that does.
+- Every `PageModel` must implement `IBasePageModel` or derive from a type that does.
 - If you want to use automatic page registration your PageModel has to have a parameterless constructor otherwise you will need to use manual registration.
 
 There are no other requirements.
