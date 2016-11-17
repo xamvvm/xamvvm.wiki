@@ -4,7 +4,7 @@
 
 - Every `Page` has to implement `IBasePage<PageModelType>`, the generic argument is a `PageModel` type that should be instantiated and linked to the page when the page is created.
 - Every `PageModel` must implement `INotifyPropertyChanged` or derive from a type that does.
-- If you want to use automatic page registration your PageModel has to have a parameterless otherwise you will need to use manual registration.
+- If you want to use automatic page registration your PageModel has to have a parameterless constructor otherwise you will need to use manual registration.
 
 There are no other requirements.
 
@@ -20,9 +20,9 @@ XamvvmCore.SetCurrentFactory(factory);
 ```
 
 The PageFactory will scan the current assembly for Pages and matching PageModels and register them. 
-**Only ViewModels with a parameterless construtor can be registered by this way.**
+**Only ViewModels with a parameterless construtor can be registered in this way.**
 
-More on initialization and registration you kan find [here](Registration)
+More on initialization and registration you can find [here](Registration)
 
 ### Displaying your MainPage
 
