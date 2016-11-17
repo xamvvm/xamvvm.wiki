@@ -62,7 +62,7 @@ factory.RegisterView<DetailPageModel, DetailPage>(
             });
 ```
 
-So if you don't want to use `automaticAssembliesDiscovery` you will have to do this for all Page/PageModel pairs. (you even can register PagemModels/Pages at later time in the programm).
+So if you don't want to use `automaticAssembliesDiscovery` you will have to do this for all Page/PageModel pairs. (you even can register PageModels/Pages at later time in the programm).
 
 If you don't provide one or both of the funcs the object will be created using Reflection (again requires a paramerterless construtor otherwise you will get an exception) 
 
@@ -115,5 +115,13 @@ MainPage = this.GetPageFromCache<MainNavigationPageModel>() as NavigationPage;
 Here `MainPageModel` and `MainPage` have been registered automatically by assemly scan as the default value for `automaticAssembliesDiscovery` is `true`.
 
 That we just can call this.GetPageFromCache is due to the fact that **xamvvm** includes [extension methods for the Application class](https://github.com/xamvvm/xamvvm/blob/master/source/Xamvvm.Forms/Extensions/ApplicationExtensions.cs) for convinience.
- 
+
+
+### Registering Container Pages
+
+To make life a bit easier when dealing with container classes like `NavigationPage` or `TabbedPage` **xamvvm** offers special registration methods for this:
+
+## TabbedPage
+
+
 
