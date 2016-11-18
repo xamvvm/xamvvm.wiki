@@ -121,7 +121,60 @@ That we just can call this.GetPageFromCache is due to the fact that **xamvvm** i
 
 To make life a bit easier when dealing with container classes like `NavigationPage` or `TabbedPage` **xamvvm** offers special registration methods for this:
 
-## TabbedPage
+#### NavigationPage
+
+For most use case you will use this version of `RegisterNavigationPage`
+
+```
+void RegisterNavigationPage<TNavPageModel, TInitalPageModel>() 	where TNavPageModel : class, IBasePageModel 
+															    where TInitalPageModel : class, IBasePageModel
+```
+
+like `factory.RegisterNavigationPage<MyNavigationPageModelType, MyFirstPageModelType>()`. When you later call `GetPageFromCache<MyNavigationPageModelType>()` it will give you an instance of your `MyNavigationPage` including an instance of `MyFirstPageModelType` as the first Page in the navigation stack.
+
+
+#### TabbedPage
+
+For most use case you will use this version of `RegisterTabbedPage` where you pass a list of PageModel types
+
+```
+public virtual void RegisterTabbedPage<TTabbedPageModel>(IEnumerable<Type> subPageModelTypes) where TTabbedPageModel : class, IBasePageModel
+```
+
+like 
+```
+factory.RegisterTabbedPage<MyTabbedPageModelType>( new Tye[] 
+    {
+        typeof(TabPageModel_1), 
+        typeof(TabPageModel_2), 
+        typeof(TabPageModel_3), 
+    })
+```
+
+
+When you later call `GetPageFromCache<MyTabbedPageModelType>()` it will give you an instance of your `MyTabbedPage` including instances for all tabs.
+
+
+#### If you need more Control over ContainerPage registration
+
+**xamvvm** also offers this methods which take creation functions that will be used to instantiate the Pages and PageModels
+
+```
+void RegisterNavigationPage<TNavPageModel>(Func<IBasePage<IBasePageModel>> initialPage = null, 
+                                           Func<TNavPageModel> createNavModel = null, 
+                                           Func<IBasePage<IBasePageModel>, IBasePage<TNavPageModel>> createNav = null) where TNavPageModel : class, IBasePageModel
+```
+
+if you have leave `initialPage = null` it will register an empty `NavigationPage` if you don't provide one of the other creattional functions it will try to instatiate the Page and PageModel based on previous autodiscovery or registration.
+
+```
+void RegisterTabbedPage<TTabbedPageModel>(Func<IEnumerable<IBasePage<IBasePageModel>>> createSubPages, 
+                                          Func<TTabbedPageModel> createTabModel = null, 
+                                          Func<IEnumerable<IBasePage<IBasePageModel>>, IBasePage<TTabbedPageModel>> createTabPage = null) where TTabbedPageModel : class, IBasePageModel
+```
+
+In contrast to the simple variant above the creational func createSubPages has to return an array of Pages not PageModels.
+
 
 
 
