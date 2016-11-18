@@ -8,4 +8,4 @@ Using `BaseCommand`has the following advantages:
 - Comand parameters can be strongly typed
 
 
-See (BaseCommand.cs)[xamvvm/source/Xamvvm.Core/Implementations/BaseCommand.cs] for Details.
+See [BaseCommand.cs](https://github.com/xamvvm/xamvvm/blob/master/source/Xamvvm.Core/Implementations/BaseCommand.cs) for Details.
