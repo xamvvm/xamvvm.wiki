@@ -1,6 +1,6 @@
 ## PageModel convenience methods
 
-All the follwing methods are extension methods based on IBasePageModel which is actually at the Moment just `INotifyPropertyChanged`
+All the following methods are extension methods based on IBasePageModel which is actually at the Moment just `INotifyPropertyChanged`
 
 ### Getting the current Page of a PageModel
 
