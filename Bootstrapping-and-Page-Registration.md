@@ -37,7 +37,7 @@ If you need to access the current PageFactory at a later time (which should be r
 Besides the automatic discovery and registration you can also register Pages/PageModels manually which can make sense when:
 
 - StartUpTime is critical and scanning the assembly would take too much time
-- You want to pass data to your Pagemodels or Pages construtor 
+- You want to pass data to your Pagemodels or Pages constructor 
 - You want to register different Pages to PageModels at runtime e.g. based on the screen size (phone/tablet)
 
 
@@ -114,7 +114,7 @@ MainPage = this.GetPageFromCache<MainNavigationPageModel>() as NavigationPage;
 
 Here `MainPageModel` and `MainPage` have been registered automatically by assemly scan as the default value for `automaticAssembliesDiscovery` is `true`.
 
-That we just can call this.GetPageFromCache is due to the fact that **xamvvm** includes [extension methods for the Application class](https://github.com/xamvvm/xamvvm/blob/master/source/Xamvvm.Forms/Extensions/ApplicationExtensions.cs) for convinience.
+That we just can call this.GetPageFromCache is due to the fact that **xamvvm** includes [extension methods for the Application class](https://github.com/xamvvm/xamvvm/blob/master/source/Xamvvm.Forms/Extensions/ApplicationExtensions.cs) for convenience.
 
 
 ### Registering Container Pages
