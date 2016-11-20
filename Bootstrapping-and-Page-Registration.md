@@ -1,9 +1,9 @@
-## Boostrapping
+## Bootstrapping
 
-Before you can use **xamvvm** it must be inialized by creating an instance of a concrete IBaseFactory class.
+Before you can use **xamvvm** it must be initialized by creating an instance of a concrete IBaseFactory class.
 
 These concrete Factories classes are available
-- **XamarinFormsPageFactory** for standard XamarinForms binding, the `BindingContext` proptery of the Page is set automatically to the PageModel
+- **XamarinFormsPageFactory** for standard XamarinForms binding, the `BindingContext` property of the Page is set automatically to the PageModel
 - **RxUIXamarinFormsPageFactory** for using *ReactiveUI* type bindings. the `ViewModel` property of the Page is set automatically to the PageModel
 
 Both offer constructors with the same parameters
@@ -62,9 +62,9 @@ factory.RegisterView<DetailPageModel, DetailPage>(
             });
 ```
 
-So if you don't want to use `automaticAssembliesDiscovery` you will have to do this for all Page/PageModel pairs. (you even can register PageModels/Pages at later time in the programm).
+So if you don't want to use `automaticAssembliesDiscovery` you will have to do this for all Page/PageModel pairs. (you even can register PageModels/Pages at later time in the program).
 
-If you don't provide one or both of the funcs the object will be created using Reflection (again requires a paramerterless construtor otherwise you will get an exception) 
+If you don't provide one or both of the funcs the object will be created using Reflection (again requires a paramerterless constructor otherwise you will get an exception) 
 
 So this would be the same as above. Only registration (linking PageModel type to Page), creation via Reflection. No `automaticAssembliesDiscovery` necessary 
 
@@ -87,13 +87,13 @@ factory.RegisterView<DetailPageModel, DetailPage>(
                 return   new DetailPageModel(dbConnection);
             });
 ```
-<sub>Given that `DataBaseService` is just an example class and the construtor of `DetailPageModel` will take a `DataBaseConnectionObject`.
+<sub>Given that `DataBaseService` is just an example class and the constructor of `DetailPageModel` will take a `DataBaseConnectionObject`.
 
 
 Here the Page will be created automatically. Notice that the `createPageModel` will be lazily executed only when a Page of this type is used. Which also can help to reduce startup time *kick the can*
 
 
-In the following example we want to pass the Page construtor a parameter like it's done for NavigationPage that need their base page passed in:
+In the following example we want to pass the Page constructor a parameter like it's done for NavigationPage that need their base page passed in:
 
 ```C#
 var factory = new XamarinFormsPageFactory(this);
@@ -143,7 +143,7 @@ public virtual void RegisterTabbedPage<TTabbedPageModel>(IEnumerable<Type> subPa
 
 like 
 ```
-factory.RegisterTabbedPage<MyTabbedPageModelType>( new Tye[] 
+factory.RegisterTabbedPage<MyTabbedPageModelType>( new Type[] 
     {
         typeof(TabPageModel_1), 
         typeof(TabPageModel_2), 
@@ -165,7 +165,7 @@ void RegisterNavigationPage<TNavPageModel>(Func<IBasePage<IBasePageModel>> initi
                                            Func<IBasePage<IBasePageModel>, IBasePage<TNavPageModel>> createNav = null) where TNavPageModel : class, IBasePageModel
 ```
 
-if you have leave `initialPage = null` it will register an empty `NavigationPage` if you don't provide one of the other creattional functions it will try to instatiate the Page and PageModel based on previous autodiscovery or registration.
+if you have leave `initialPage = null` it will register an empty `NavigationPage` if you don't provide one of the other creation functions it will try to instantiate the Page and PageModel based on previous autodiscovery or registration.
 
 ```
 void RegisterTabbedPage<TTabbedPageModel>(Func<IEnumerable<IBasePage<IBasePageModel>>> createSubPages, 
@@ -173,7 +173,7 @@ void RegisterTabbedPage<TTabbedPageModel>(Func<IEnumerable<IBasePage<IBasePageMo
                                           Func<IEnumerable<IBasePage<IBasePageModel>>, IBasePage<TTabbedPageModel>> createTabPage = null) where TTabbedPageModel : class, IBasePageModel
 ```
 
-In contrast to the simple variant above the creational func createSubPages has to return an array of Pages not PageModels.
+In contrast to the simple variant above the creation func createSubPages has to return an array of Pages not PageModels.
 
 
 
