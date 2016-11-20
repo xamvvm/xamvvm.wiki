@@ -1,4 +1,4 @@
-**xamvvm** contains a simple but handy loging service. It's implemented as extension method of the type `Object` which makes its use very convinient.
+**xamvvm** contains a simple but handy logging service. It's implemented as extension method of the type `Object` which makes its use very convenient.
 
 If you want to use it you have to create object that implements `IBaseLogger` 
 
@@ -38,7 +38,7 @@ so all you have to do is
 ```C#
 XamvvmCore.Logger = new BaseLogger();
 
-//and you cann called
+//and you can call
 
 anyObject.Info("My Info");
 ```
