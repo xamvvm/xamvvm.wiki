@@ -1,4 +1,4 @@
-**xamvvm** encourages<sup>*</sup> PageModel driven Navigation. Which means Pages shouln't now anything about the App's workflow. All Pushing and Popping of pages is done by the ViewModel.
+**xamvvm** encourages<sup>*</sup> PageModel driven Navigation. Which means Pages shouldn't know anything about the App's workflow. All Pushing and Popping of pages is done by the ViewModel.
 
 <sub>* You could almost say enforces. But if you would not want to use PageModel first navigation you are wrong here ;-) </sub>
 
@@ -36,7 +36,7 @@ bool wasSuccessFullPushed = await this.PushPageAsync(pageToPush);
 ```
 
 
-If you want to modify the PageModel before the Page is displayed you can provide an `Action<YourPageModelType>` that is excuted on the pushed page's PageModel.
+If you want to modify the PageModel before the Page is displayed you can provide an `Action<YourPageModelType>` that is executed on the pushed page's PageModel.
 This can be used to pass data from on PageModel to the other when pushing a Page.
 
 ```C#
@@ -48,7 +48,7 @@ bool wasSuccessFullPushed = await this.PushPageAsync(DetailPage,
 
 This would call the method `SetData` of the DetailPageModel and pass the local variable `DataForDetailPage`. 
 
-The above method expects a Page object to push, that you will normally aquire by calling `this.GetPageFromCache()` or `this.GetPageAsNewInstance()` which gives you finer control on page creation. See [Pages And PageModels](Pages-And-PageModels) for details.
+The above method expects a Page object to push, that you will normally acquire by calling `this.GetPageFromCache()` or `this.GetPageAsNewInstance()` which gives you finer control on page creation. See [Pages And PageModels](Pages-And-PageModels) for details.
 
 
 **In most cases you just want to define the PageModel  that should be pushed:**
@@ -107,14 +107,14 @@ If you have pushed the Page with`PushModalPageAsync` and `PushModalPageFromCache
 
 ### Manipulating the Navigation Stack
 
-Sometimes it may be necessary to remove a Page that's somewhere down the stack from the NavigationStack so that wenn  popping this page will no longer displayed. This can be achieved by using  `RemovePageAsync()
+Sometimes it may be necessary to remove a Page that's somewhere down the stack from the NavigationStack so that when  popping this page will no longer displayed. This can be achieved by using  `RemovePageAsync()
 
 
 ```C#
 /// <summary>
 /// Removes the page from current navigation stack.
 /// </summary>
-/// <returns>sucess as bool</returns>
+/// <returns>success as bool</returns>
 /// <param name="currentPageModel">Current page model.</param>
 /// <param name="pageModelAndPageToRemove">Page to remove referenced by it's PageModel.</param>
 /// <typeparam name="TCurrentPageModel">The 1st type parameter.</typeparam>
@@ -182,7 +182,7 @@ If your PageModel or your Page implements one or more of the following Interface
 
 
 ```C#
-	/// If you want to implment all navigation events just use this Interface 
+	/// If you want to implement all navigation events just use this Interface 
     public interface INavigationInterceptors : INavigationRemovingFromCache, INavigationCanPush, INavigationPushed, 
         INavigationCanPop, INavigationPopped, INavigationCanInsert, INavigationInserted, INavigationCanRemove, INavigationRemoved
 	{
