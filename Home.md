@@ -17,7 +17,7 @@
 - [Commands](Commands)
 - [Unit Test Support](Unit-Tests)
 
-- [**ReactiveUI together with xmvvm**](RxUI)
+- [**ReactiveUI together with xmvvm**](ReactiveUI-in-unison-with-xamvvm)
 
 
 - [HowTo...](HowTo)
