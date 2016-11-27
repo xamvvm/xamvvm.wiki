@@ -1,8 +1,8 @@
-**xamvvm** supports unit testing of pagemodel based navigation by providing an `XamvvmMockFactory` which behaves likle the real factories but without pushing or popping any real pages. 
+**xamvvm** supports unit testing of pagemodel based navigation by providing an `XamvvmMockFactory` which behaves like the real factories but without pushing or popping any real pages. 
 
-To check if PageModel based operations were sucessfull `XamvvmMockFactory` offers the following static properties:
+To check if PageModel based operations were successful `XamvvmMockFactory` offers the following static properties:
 
-* **LastActionSuccess** will tell you if a navigation method was sucessfull and not intercepted
+* **LastActionSuccess** will tell you if a navigation method was successful and not intercepted
 * **XammvvmAction** tells you the last action that was executed
 * **TargetPageModel** gives you the  PageModel that was Pushed/Popped
 
