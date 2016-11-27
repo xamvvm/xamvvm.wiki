@@ -15,7 +15,7 @@ Before you can use **xamvvm** you have to create a concrete IBaseFactory instanc
 The most basic way is:
 
 ```C#
-var factory = new XamarinFormsPageFactory(this);
+var factory = new XamvvmFormsFactory(this);
 XamvvmCore.SetCurrentFactory(factory);
 ```
 
@@ -31,7 +31,7 @@ public App()
 {
 	InitializeComponent();
 
-	var factory = new XamarinFormsPageFactory(this);
+	var factory = new XamvvmFormsFactory(this);
 
 	XamvvmCore.SetCurrentFactory(factory);
 

@@ -9,10 +9,10 @@ These concrete Factories classes are available
 Both offer constructors with the same parameters
 
 ```C#
-public XamarinFormsPageFactory(Application appInstance, 
-                               int maxPageCacheItems = 6, 
-                               bool automaticAssembliesDiscovery = true, 
-                               params Assembly[] additionalPagesAssemblies)
+public XamvvmFormsFactory(Application appInstance, 
+                          int maxPageCacheItems = 6, 
+                          bool automaticAssembliesDiscovery = true, 
+                          params Assembly[] additionalPagesAssemblies)
 ```
 
 - `appInstance`: a reference to your `Application` object. Just pass `this` when creating the factory from your Apps construtor
