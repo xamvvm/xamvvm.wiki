@@ -18,13 +18,13 @@ MainPage = this.GetPageFromCache<DemoListViewPageModel>() as Page;
 
 To be able to use this your Pages have to be declared like:
 
-```
+```C#
 public partial class MyPage : IBasePage<MyViewModel> <IViewFor<MyViewModel>
 ```
 
 And you ViewModels like:
 
-```
+```C#
 public class MyViewModel : ReactiveObject, IBasePageModel
 ```
 
@@ -32,7 +32,7 @@ And that's it.
 
 With this navigation using `ReactiveCommands` can look like this:
 
-```
+```C#
 NextPageCommmand = ReactiveCommand.CreateFromTask(() =>
                         this.PushPageFromCacheAsync<MainMenuTabPageModel>());
 ```
@@ -45,7 +45,7 @@ If you are like me and don't like your class definitions clutered with interface
 
 >**Important: You do not have to use this classes and interfaces**
 
-```
+```C#
 public interface IBasePageRxUI<TPageModel> : IBasePage<TPageModel>, IViewFor<TPageModel> where TPageModel : BasePageModelRxUI
 {
 }
@@ -53,13 +53,13 @@ public interface IBasePageRxUI<TPageModel> : IBasePage<TPageModel>, IViewFor<TPa
 
 Your definition from above looks then like:
 
-```
+```C#
 public partial class MyPage : IBasePageRxUI<MyViewModel>
 ```
 
 The same goes for the ViewModel were we offer a BaseViewModel:
 
-```
+```C#
 public class BasePageModelRxUI : ReactiveObject, IBasePageModel
 {
 }
@@ -68,7 +68,7 @@ public class BasePageModelRxUI : ReactiveObject, IBasePageModel
 Also we includes derived base classes for the most used Xamarin Forms page Types:
 
 
-```
+```C#
 public class BaseContentPageRxUI<TPageModel> : ReactiveContentPage<TPageModel>,  IBasePageRxUI<TPageModel> where TPageModel : BasePageModelRxUI
 
 public class BaseNavigationPageRxUI<TPageModel> : ReactiveNavigationPage<TPageModel>, IBasePageRxUI<TPageModel> where TPageModel : BasePageModelRxUI
@@ -80,7 +80,7 @@ public class BaseMasterDetailPageRxUI<TPageModel> : ReactiveMasterDetailPage<TPa
 
 By using them your Xaml defintion would look like:
 
-```
+```C#
 <xamvvm:BaseContentPageRxUI x:TypeArguments="MyProjectNamespace:MyPageModel" xmlns="http://xamarin.com/schemas/2014/forms" xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
         xmlns:xamvvm="clr-namespace:Xamvvm;assembly=Xamvvm.Forms.RxUI"
 ```
