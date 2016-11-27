@@ -8,7 +8,7 @@ While `XamvvmFormsFactory` assigns the PageModel as BindingContext of its Page w
 
 So initialization just look like this:
 
-```
+```C#
 var factory = new XamvvmFormsRxUIFactory(this);
 XamvvmCore.SetCurrentFactory(factory);
 
