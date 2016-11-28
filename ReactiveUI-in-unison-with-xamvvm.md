@@ -19,7 +19,7 @@ MainPage = this.GetPageFromCache<DemoListViewPageModel>() as Page;
 To be able to use this your Pages have to be declared like:
 
 ```C#
-public partial class MyPage : IBasePage<MyViewModel> <IViewFor<MyViewModel>
+public partial class MyPage : IBasePage<MyViewModel>, IViewFor<MyViewModel>
 ```
 
 And you ViewModels like:
@@ -46,7 +46,8 @@ If you are like me and don't like your class definitions clutered with interface
 >**Important: You do not have to use this classes and interfaces**
 
 ```C#
-public interface IBasePageRxUI<TPageModel> : IBasePage<TPageModel>, IViewFor<TPageModel> where TPageModel : BasePageModelRxUI
+public interface IBasePageRxUI<TPageModel> 
+    : IBasePage<TPageModel>, IViewFor<TPageModel> where TPageModel : BasePageModelRxUI
 {
 }
 ```
@@ -69,13 +70,17 @@ Also we includes derived base classes for the most used Xamarin Forms page Types
 
 
 ```C#
-public class BaseContentPageRxUI<TPageModel> : ReactiveContentPage<TPageModel>,  IBasePageRxUI<TPageModel> where TPageModel : BasePageModelRxUI
+public class BaseContentPageRxUI<TPageModel> 
+    : ReactiveContentPage<TPageModel>, IBasePageRxUI<TPageModel> where TPageModel : BasePageModelRxUI
 
-public class BaseNavigationPageRxUI<TPageModel> : ReactiveNavigationPage<TPageModel>, IBasePageRxUI<TPageModel> where TPageModel : BasePageModelRxUI
+public class BaseNavigationPageRxUI<TPageModel> 
+    : ReactiveNavigationPage<TPageModel>, IBasePageRxUI<TPageModel> where TPageModel : BasePageModelRxUI
 
-public class BaseTabbedPageRxUI<TPageModel> : ReactiveTabbedPage<TPageModel>, IBasePageRxUI<TPageModel> where TPageModel : BasePageModelRxUI
+public class BaseTabbedPageRxUI<TPageModel> 
+    : ReactiveTabbedPage<TPageModel>, IBasePageRxUI<TPageModel> where TPageModel : BasePageModelRxUI
 
-public class BaseMasterDetailPageRxUI<TPageModel> : ReactiveMasterDetailPage<TPageModel>,  IBasePageRxUI<TPageModel> where TPageModel : BasePageModelRxUI
+public class BaseMasterDetailPageRxUI<TPageModel> 
+    : ReactiveMasterDetailPage<TPageModel>,  IBasePageRxUI<TPageModel> where TPageModel : BasePageModelRxUI
 ```
 
 By using them your Xaml defintion would look like:
