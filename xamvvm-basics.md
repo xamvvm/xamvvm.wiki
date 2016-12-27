@@ -51,7 +51,7 @@ The [Cache](Caching) can hold only one instance of a PageModel of the same type 
 #### Example:
 ```C#
 var page = this.GetPageAsNewInstance<HomePageModel>(saveOrReplaceInCache: true);
-var theSamePageFromCache = this.GetMessagablePageFromCache<HomePageModel>();
+var theSamePageFromCache = this.PageFromCache<HomePageModel>();
 ```
 
 #### Navigating
