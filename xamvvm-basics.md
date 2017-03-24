@@ -22,7 +22,7 @@ XamvvmCore.SetCurrentFactory(factory);
 The PageFactory will scan the current assembly for Pages and matching PageModels and register them. 
 **Only ViewModels with a parameterless construtor can be registered in this way.**
 
-More on initialization and registration you can find [here](Registration)
+More on initialization and registration you can find [here](Bootstrapping-and-Page-Registration)
 
 ### Displaying your MainPage
 
