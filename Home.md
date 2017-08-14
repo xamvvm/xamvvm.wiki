@@ -15,6 +15,7 @@
 - [Navigation](Navigation)
 - [Page Caching](Caching)
 - [Commands](Commands)
+- [IOC - Inversion of Control](https://github.com/xamvvm/xamvvm/wiki/IOC)
 - [Unit Test Support](Unit-Tests)
 
 - [**ReactiveUI together with xmvvm**](ReactiveUI-in-unison-with-xamvvm)
